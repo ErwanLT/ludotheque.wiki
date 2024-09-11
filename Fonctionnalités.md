@@ -11,9 +11,13 @@
 
 ## Utilisation
 ### Authentification
+![img.png](login.png)
+
 Lors de la connexion, un utilisateur avec le rôle ADMIN a accès à des fonctionnalités supplémentaires, telles que la gestion des utilisateurs. Les utilisateurs avec le rôle USER ne peuvent voir et gérer que leurs propres jeux.
 
 ### Enregistrement des utilisateurs
+![img.png](register.png)
+
 L'application permet aux utilisateurs de créer leur propre compte via un formulaire d'enregistrement. Voici comment utiliser cette fonctionnalité :
 
 1. **Page de création de compte** : Sur la page de connexion, un bouton "Créer un compte" est disponible pour les nouveaux utilisateurs.
@@ -25,9 +29,13 @@ Si vous êtes administrateur, vous n'avez plus besoin de créer des comptes manu
 Cette fonctionnalité simplifie la gestion des utilisateurs et permet à l'application de gérer un plus grand nombre d'utilisateurs sans surcharge pour l'administrateur.
 
 ### Liste des Jeux
+![img.png](game_list.png)
+
 La page principale affiche une liste de tous les jeux de société associés à l'utilisateur connecté. Vous pouvez filtrer cette liste en utilisant le champ de recherche en haut de la page.
 
 ### Ajouter/Modifier un Jeu
+![img.png](editGame.png)
+
 Pour ajouter un nouveau jeu, cliquez sur le bouton "**Ajouter jeu**". Pour modifier un jeu existant, cliquez sur une ligne de la liste. Un formulaire s'affiche alors, vous permettant de remplir ou de modifier les informations suivantes :
 
 * Nom du jeu
@@ -45,5 +53,7 @@ Si un jeu n'est pas une extension, un bouton "**Ajouter une extension**" appara�
 Vous pouvez supprimer un jeu ou une extension en cliquant sur le bouton "**Supprimer**" dans le formulaire d'édition.
 
 ### Gestion des Utilisateurs (Admin)
+![img.png](users.png)
+
 L'utilisateur avec le rôle ADMIN peut accéder à la gestion des utilisateurs via un menu dédié. Il peut ajouter de nouveaux utilisateurs, modifier leurs informations (nom d'utilisateur, mot de passe, rôle) ou les supprimer. Cependant, un contrôle est en place pour empêcher la suppression du dernier administrateur.
 
