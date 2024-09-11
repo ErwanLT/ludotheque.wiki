@@ -1,0 +1,2 @@
+# Ludothèque - Gestion des Jeux de Société
+Ce projet est une application de gestion de jeux de société permettant de répertorier, visualiser et gérer des jeux, y compris leurs extensions. L'application est construite avec Spring Boot et Vaadin pour une interface utilisateur fluide.
