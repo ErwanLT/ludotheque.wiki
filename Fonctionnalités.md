@@ -57,3 +57,7 @@ Vous pouvez supprimer un jeu ou une extension en cliquant sur le bouton "**Suppr
 
 L'utilisateur avec le rôle ADMIN peut accéder à la gestion des utilisateurs via un menu dédié. Il peut ajouter de nouveaux utilisateurs, modifier leurs informations (nom d'utilisateur, mot de passe, rôle) ou les supprimer. Cependant, un contrôle est en place pour empêcher la suppression du dernier administrateur.
 
+### Gestion de compte
+![img.png](profil.png)
+
+En tant qu'utilisateur, je peux éditer les informations de mon profil.<br>
